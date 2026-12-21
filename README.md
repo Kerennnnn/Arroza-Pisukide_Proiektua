@@ -29,4 +29,18 @@ Errepositorio honetan, ikasleek partekatutako eraikin bateko zereginak eta gastu
 
 Proiektu honen helburua da, apartamentu berean bizi diren ikasleei egunerokoan sortzen zaizkien zeregin eta gastu guztiak kudeatzeko aukera emango dien webgune bat sortzea.
 
+<br>
+
+
+## 2. Erabiltzaile Profila (User Profile)
+
+* **Erabiltzaile mota:** Webgunera hurbilduko den publikoa oso txikia izango da:
+  * **Gazteak:** Ingurune digitalean esperientzia handia dutenak eta nabigazio azkarra espero dutenak, ikasleak direnez, erabiltzaile mota bakarra izango da.
+* **Funtsezko irizpidea:** Interfazearen erabilgarritasuna eta irisgarritasuna ardatz nagusia izango da garapen osoan zehar.
+* **Identifikatutako rol nagusiak:**
+  * **Erabiltzaile erregistratua (Arrunta, derrigorrezkoa):** Apartamentuan bizi diren erabiltzaileek soilik izango dute orrialdera sartzeko aukera, eurek sortutako kontu bat erabiliz.
+  * **Administratzailea:** Edukien, zereginak eta gastuen kudeaketaz arduratzen den profila.
+
+<br>
+
 
