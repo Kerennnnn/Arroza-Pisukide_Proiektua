@@ -35,7 +35,7 @@ Proiektu honen helburua da, apartamentu berean bizi diren ikasleei egunerokoan s
 ## 2. Erabiltzaile Profila (User Profile)
 
 * **Erabiltzaile mota:** Webgunera hurbilduko den publikoa oso txikia izango da:
-  * **Gazteak:** Ingurune digitalean esperientzia handia dutenak eta nabigazio azkarra espero dutenak, ikasleak direnez, erabiltzaile mota bakarra izango da.
+  * **Gazteak:** Ingurune digitalean esperientzia handia dutenak eta nabigazio azkarra espero dutenak, pisuan ikasleak bakarrik biziko direnez, erabiltzaile mota bakarra egongo da.
 * **Funtsezko irizpidea:** Interfazearen erabilgarritasuna eta irisgarritasuna ardatz nagusia izango da garapen osoan zehar.
 * **Identifikatutako rol nagusiak:**
   * **Erabiltzaile erregistratua (Arrunta, derrigorrezkoa):** Apartamentuan bizi diren erabiltzaileek soilik izango dute orrialdera sartzeko aukera, eurek sortutako kontu bat erabiliz.
