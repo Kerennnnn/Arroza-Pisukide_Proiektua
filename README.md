@@ -48,11 +48,11 @@ Proiektu honen helburua da, apartamentu berean bizi diren ikasleei egunerokoan s
 Webguneko krokisa burutzean **Mobile first** kontuan izan da, aldi berean, webgunea ahalik eta irisgarriena izan dadin edozein desgaitasun mota duten erabiltzaileentzat, sinplea eta guztientzat ulerterraza izango da, eta kontraste handiko koloreak erabiliko ditu.
 
 
-### 4.1. Mugikorra
+### 3.1. Mugikorra
 
 
 
-### 4.2. Mahaigaina
+### 3.2. Mahaigaina
 
 
 
