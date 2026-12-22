@@ -9,8 +9,9 @@ Errepositorio honetan, ikasleek partekatutako eraikin bateko zereginak eta gastu
 - [1. Sarrera](#1-sarrera)
 - [2. Erabiltzaile Profila (User Profile)](#2-erabiltzaile-profila-user-profile)
 - [3. Krokisa (Wireframes)](#3-krokisa-wireframes)
-  - [3.1. Mugikorra](#41-mugikorra)
-  - [3.2. Mahaigaina](#42-mahaigaina)
+  - [3.1. Mugikorra](#31-mugikorra)
+  - [3.2. Mahaigaina](#32-mahaigaina)
+  - [3.3. Logina](#33-logina)
 - [4. Nabigazio Mapa](#5-nabigazio-mapa)
 - [5. Estilo Gida](#6-estilo-gida)
   - [5.1. Koloreak](#61-koloreak)
@@ -50,12 +51,17 @@ Webguneko krokisa burutzean **Mobile first** kontuan izan da, aldi berean, webgu
 
 ### 3.1. Mugikorra
 
-
+![Mugikor prototipoa](irudiak/Mugikorra%20zirriborroa.png)
 
 ### 3.2. Mahaigaina
 
+![Mahaigaina prototipoa](irudiak/Zirriborroa.png)
 
+### 3.3. Logina
+
+![Login prototipoa](irudiak/Login.png)
 
 <br>
 
+## 4. Nabigazio mapa
 
